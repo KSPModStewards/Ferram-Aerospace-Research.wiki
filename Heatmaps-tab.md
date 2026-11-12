@@ -76,6 +76,8 @@ It just shows the stability tab results at each cell's speed and altitude, so yo
 
 Controls above the gap set up the sweep and need a Run to take effect; controls below it only change how finished maps are drawn and never re-sweep.
 
+<img width="889" height="239" alt="Screenshot 2026-11-11 232420" src="https://github.com/user-attachments/assets/1e7c60ec-757c-4f11-9ecd-379e7fe18adb" />
+
 ### Sweep setup
 
 | Control | What it does |
