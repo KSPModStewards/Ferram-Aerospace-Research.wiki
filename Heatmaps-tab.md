@@ -1,6 +1,7 @@
 ## Overview
 
 The Heatmaps tab sweeps a grid of speed and altitude for the craft in the editor and colors every cell by two answers: can it hold level flight there, and are its stability derivatives the right sign there. One Run fills both maps over the same grid, so you can read where the aircraft can fly against where it flies well.
+<img width="915" height="1154" alt="Screenshot 2026-11-11 201753" src="https://github.com/user-attachments/assets/5ecaf4f7-ad33-4d86-9fac-44e62c45f057" />
 
 - **Performance envelope map** (one per engine type, plus a combined map): for each cell, trims the aircraft for level flight, compares drag against available thrust, and reports throttle, fuel flow, endurance, range, climb rate, AoA and L/D.
 - **Stability map** (one, shared): counts how many of 11 stability derivatives have the wrong sign at each cell.
