@@ -18,6 +18,8 @@ In the VAB or SPH, open the FAR editor window and pick **Heatmaps** from the mod
 
 ## Reading the heatmap
 
+<img width="664" height="407" alt="Screenshot 2026-11-11 232233" src="https://github.com/user-attachments/assets/b6e96409-073e-4802-8fc3-e04d02c13f70" />
+
 Every map shares the same axes: speed across (Mach, or true airspeed in m/s), altitude up (km). Each cell is one steady level-flight condition at the mass picked on the Fuel slider. Hover over any cell for its numbers; the color is only a quick read.
 
 ### Envelope map colors
@@ -51,6 +53,8 @@ Every tooltip ends with a block for that altitude row: **Top speed** and **Min l
 Above each envelope map: **Ceiling**, **Top speed**, **Best endurance** and **Best range** for that engine type at the current fuel load. Below the zoom row, two notes appear when any map is clipped: raise the max altitude or max speed to see the real ceiling or top speed.
 
 ### Stability map
+
+<img width="337" height="386" alt="Screenshot 2026-11-11 232224" src="https://github.com/user-attachments/assets/aaee220d-1ff0-42a5-9044-ad5dfcd06ae4" />
 
 It just shows the stability tab results at each cell's speed and altitude, so you can get a quick overview of stability across various flight conditions. Each cell counts how many of 11 stability derivatives have the wrong sign there: **blue = none, through green and yellow, to red = all 11**. Cells outside the level-flight envelope keep their color but are dimmed, since the aircraft can pass through them but not hold them. Purple means the derivative solve errored (see KSP.log). The tooltip lists each out-of-range derivative with its value, expected sign, and the same explanation the Stability tab shows.
 
